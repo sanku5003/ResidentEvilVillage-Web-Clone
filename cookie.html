@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capcom Cookie Consent</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Noto+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-gold: #E3DDA4;
+            --color-dark-gray: #1a1a1a;
+            --color-black: #000000;
+            --font-header: 'Cinzel', serif;
+            --font-body: 'Noto Sans', sans-serif;
+        }
+
+        body {
+            background-color: var(--color-black);
+            font-family: var(--font-body);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            color: white;
+            margin: 0;
+            padding: 20px;
+        }
+
+        #consent-modal {
+            max-width: 90%;
+            width: 450px;
+            background-color: var(--color-dark-gray);
+            padding: 2rem;
+            border: 2px solid var(--color-gold);
+            box-shadow: 0 0 20px 5px rgba(227, 221, 164, 0.2);
+            z-index: 1000;
+            box-sizing: border-box;
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        
+        .header-frame {
+            border-bottom: 1px solid var(--color-gold);
+            padding-bottom: 1rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .header-frame p {
+            font-size: 0.75rem; 
+            color: #ccc;
+            margin-bottom: 0.5rem;
+        }
+
+        .header-frame h1 {
+            font-family: var(--font-header);
+            font-size: 1.75rem;
+            color: var(--color-gold);
+            text-shadow: 0 0 5px rgba(227, 221, 164, 0.5);
+            margin: 0;
+        }
+
+        .consent-text {
+            line-height: 1.6;
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .consent-text a {
+            color: var(--color-gold);
+            text-decoration: underline;
+        }
+
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .btn-gold {
+            background: linear-gradient(to bottom, #e4dea5 0%, #6b6143 100%);
+            color: var(--color-black);
+            font-family: var(--font-header);
+            font-weight: 700;
+            padding: 12px 24px;
+            border: none;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .btn-gold:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(227, 221, 164, 0.5);
+        }
+
+        .manage-link {
+            display: block;
+            text-align: center;
+            margin-top: 1rem;
+            color: var(--color-gold);
+            font-size: 0.85rem;
+            text-decoration: none;
+        }
+
+        #message-box {
+            position: fixed;
+            top: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: #333;
+            border: 2px solid var(--color-gold);
+            padding: 15px 30px;
+            box-shadow: 0 0 10px rgba(227, 221, 164, 0.7);
+            z-index: 1001;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s, visibility 0.3s;
+        }
+        
+        #message-box.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .fade-out {
+            animation: fadeOut 0.5s forwards;
+        }
+
+        @keyframes fadeOut {
+            to {
+                opacity: 0;
+                visibility: hidden;
+                transform: translateY(100px);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="consent-modal" role="dialog" aria-modal="true" aria-labelledby="consent-title">
+        <div class="header-frame">
+            <p>Official Capcom Website</p>
+            <h1 id="consent-title">PRIVACY & COOKIES</h1>
+        </div>
+
+        <div class="consent-text">
+            <p>Welcome to the Capcom website. We use essential cookies to ensure our site functions correctly. To improve your experience, personalize content, and provide advertising, we request your consent for additional tracking technologies. By clicking "Accept All Cookies," you agree to our use of these technologies.</p>
+        </div>
+
+        <div class="button-container">
+            <button id="accept-btn" class="btn-gold" aria-label="Accept all cookies and close this dialogue">
+                Accept All Cookies
+            </button>
+            
+            <a href="#" class="manage-link" onclick="event.preventDefault(); showMessage('Redirecting to cookie management panel...');">
+                Manage Settings
+            </a>
+        </div>
+    </div>
+
+    <div id="message-box" aria-live="polite">
+        <p></p>
+    </div>
+
+    <script>
+        
+        const consentModal = document.getElementById('consent-modal');
+        const acceptBtn = document.getElementById('accept-btn');
+        const messageBox = document.getElementById('message-box');
+
+        function showMessage(text) {
+            const messageText = messageBox.querySelector('p');
+            messageText.textContent = text;
+            messageBox.classList.add('visible');
+            
+            setTimeout(() => {
+                messageBox.classList.remove('visible');
+            }, 3000);
+        }
+
+        acceptBtn.addEventListener('click', () => {
+
+            location.href = 'main.html';
+            
+            consentModal.classList.add('fade-out');
+            setTimeout(() => {
+                consentModal.innerHTML = '<h2 style="color:var(--color-gold); font-family:var(--font-header); font-size: 2rem; text-align:center;">CAPCOM COOKIES ACCEPTED</h2><p style="text-align:center; margin-top: 1rem;">Redirecting to the main page...</p>';
+            }, 500);
+        });
+
+    </script>
+</body>
+</html>

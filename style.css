@@ -1,0 +1,1208 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    transition: ease-in 0.5s all;
+    background: transparent;
+    overflow: hidden;
+    box-shadow: inset 0px 0px 500px;
+    text-shadow: 0px 0px 5px black;
+}
+
+.section1 {
+    position: relative;
+    bottom: 100vh;
+    z-index: -1;
+}
+
+.main-background {
+    position: sticky;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: black;
+}
+
+.bg1 img {
+    width: 100%;
+    overflow: hidden;
+}
+
+.bg2 video {
+    width: 100%;
+    overflow: hidden;
+}
+
+.bg1 {
+    display: block;
+}
+
+.bg2 {
+    display: none;
+}
+
+.in {
+    animation: showin 2000ms ease-in 0s forwards;
+}
+
+@keyframes showin {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.gold-color {
+    color: #E3DDA4;
+}
+
+.section2 {
+    display: none;
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    bottom: 200vh;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    box-shadow: inset 0px 0px 500px;
+    animation: opacity 800ms ease-in 0ms forwards;
+    text-shadow: 0px 0px 5px black;
+}
+
+.view {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 0;
+}
+
+.part1 {
+    width: 20%;
+    height: 100%;
+
+}
+
+.part2 {
+    width: 60%;
+    height: 100%;
+}
+
+.part2 {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+}
+
+.part2 img {
+    width: 48%;
+    margin-top: 34%;
+}
+
+.part2 p {
+    font-size: 60px;
+    margin-top: 20px;
+}
+
+.part3 {
+    width: 20%;
+    height: 100%;
+}
+
+.menu-icon {
+    width: 70px;
+    height: 70px;
+    background-color: rgb(0, 0, 0);
+    padding: 12px;
+    box-sizing: content-box;
+    margin-top: 30px;
+    margin-left: 30px;
+
+    box-shadow: 0px 0px 10px black;
+
+
+}
+
+.box-pattern {
+    border-width: 18px;
+    border-style: solid;
+    border-image: url("enclose_flame.png") 18 stretch;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    height: 37px;
+    cursor: pointer;
+
+}
+
+
+.gold {
+    background-color: #E3DDA4;
+    width: 85%;
+    height: 2px;
+    box-shadow: 0px 0px 10px #E3DDA4;
+
+}
+
+.btn-buy {
+
+    padding: 15px 50px;
+    border: none;
+
+    background-color: transparent;
+    background-image: url('btn_pattern.png');
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+    font-size: 24px;
+    position: relative;
+    z-index: 100;
+}
+
+.btn {
+    margin-top: auto;
+    width: fit-content;
+    background: linear-gradient(to bottom, #e4dea5 0%, #6b6143 100%);
+    /* transform: translateY(-100px); */
+    opacity: 0;
+    animation: opacity 400ms ease-in 500ms forwards;
+}
+
+@keyframes opacity {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Menu animations */
+.menu {
+    width: 0px;
+    height: 98%;
+    background-image: url("gnav_bg.png");
+    background-size: cover;
+    background-position: center;
+    padding: 15px;
+    animation: menu 600ms ease 0s forwards;
+    display: none;
+}
+
+@keyframes menu {
+    0% {
+        width: 0px;
+    }
+
+    100% {
+        width: 180px;
+    }
+}
+
+.inner-menu {
+    height: 95%;
+    border-width: 18px;
+    border-style: solid;
+    border-image: url("enclose_flame.png") 18 stretch;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu-item {
+    color: white;
+    font-size: 24px;
+    margin-top: 10px;
+    text-decoration: none;
+    font-style: 100;
+    transform: translateX(-500px);
+
+}
+
+.menu-item:hover {
+    color: #a89c76;
+}
+
+/* Individual menu item delays are fine here since they are part of the initial screen logic */
+.i1 {
+    animation: blur-in 1000ms ease-in 0ms forwards;
+}
+
+.i2 {
+    animation: blur-in 1000ms ease-in 50ms forwards;
+}
+
+.i3 {
+    animation: blur-in 1000ms ease-in 100ms forwards;
+}
+
+.i4 {
+    animation: blur-in 1000ms ease-in 150ms forwards;
+}
+
+.i5 {
+    animation: blur-in 1000ms ease-in 200ms forwards;
+}
+
+.i6 {
+    animation: blur-in 1000ms ease-in 250ms forwards;
+}
+
+@keyframes blur-in {
+    0% {
+        transform: translateX(-500px);
+        filter: blur(10px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0px);
+        filter: blur(0px);
+        opacity: 1;
+    }
+}
+
+.part3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    align-items: center;
+}
+
+.copy {
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.901);
+    width: 200px;
+    height: 200px;
+    border: 5px solid #e4dea5;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #E3DDA4;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+/* --- SCROLL ANIMATION CSS (The Core Fix) --- */
+
+/* 1. Initial State (Applied by JS to elements outside the initial view) */
+/* Select all elements that should animate and set them to initial hidden state */
+.awards, .topics, .about, .characters, .locations, .gameplay, .village:nth-of-type(2), .vr-mode, .ge-flex, footer, .end,
+.awards *, .topics *, .about *, .characters *, .locations *, .gameplay *, .village:nth-of-type(2) *, .vr-mode *, .ge-flex *, footer *, .end * {
+    /* Only elements that are not part of the initial viewport should have this default */
+    opacity: 0;
+    transform: translateY(100px);
+    /* Transition is necessary if you use the 'enter' class without specifying animation */
+    /* We use animation here, so no need for transition property */
+}
+
+/* 2. Protection for Initial Viewport Elements */
+/* Explicitly ensure initial screen content is fully visible and not moved by general selectors */
+.view, .view * {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+/* 3. Animation Triggers */
+
+/* The 'enter' class triggers the animation for the parent element immediately (0ms delay) */
+.enter {
+    animation: entering 700ms ease 0ms forwards !important;
+}
+
+/* Cascading Animation: Direct Children */
+/* This selects any element one level deep inside a parent that has the 'enter' class */
+.enter > * {
+    animation: entering 700ms ease 150ms forwards !important;
+}
+
+/* Cascading Animation: Grandchildren (e.g., cards/images inside a flex container) */
+.enter > * > * {
+    animation: entering 700ms ease 300ms forwards !important;
+}
+
+/* Cascading Animation: Great-grandchildren (for elements nested 3 levels deep, like card content) */
+.enter > * > * > * {
+    animation: entering 700ms ease 450ms forwards !important;
+}
+
+
+/* 4. Keyframes Definition */
+@keyframes entering {
+    0% {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1 !important; /* Use !important to ensure final visibility */
+    }
+}
+/* --- END SCROLL ANIMATION CSS --- */
+
+.awards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 60px;
+    gap: 60px;
+
+}
+/* ... rest of your CSS file remains below this point ... */
+/* ... (Ensure the rest of your original CSS code is present after this point) ... */
+
+
+.aw1 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.aw1 img {
+    width: 120px;
+
+}
+
+.aw2 {
+
+    padding: 40px 80px;
+    background-color: rgba(2, 73, 160, 0.551);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 3px solid #0248a0;
+}
+
+.ps {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.ps img {
+    width: 300px;
+}
+
+.ps p {
+    color: white;
+    font-family: sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    width: 425px;
+}
+
+.ps-btn {
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    padding: 12px 40px;
+    border: none;
+    background-color: #0248a0;
+
+    &:hover {
+
+        background-color: #033c82;
+    }
+}
+
+.topics {
+    width: 100%;
+    margin-top: 60px;
+
+
+}
+
+.topics .gold-color {
+    font-size: 60px;
+    text-align: center;
+}
+
+.news {
+    display: grid;
+    grid-template-columns: repeat(15, 1fr);
+    padding: 40px;
+    gap: 40px;
+    overflow-x: auto;
+    overflow-y: hidden;
+
+}
+
+.news::-webkit-scrollbar {
+    height: 10px;
+
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.news::-webkit-scrollbar-thumb {
+    background-color: #978243;
+    border-radius: 4px;
+
+}
+
+.news::-webkit-scrollbar-track {
+    background-color: #393939;
+    border-radius: 4px;
+
+}
+
+
+
+.card {
+    background-color: black;
+    border: 1px solid #a89c76;
+    width: 300px;
+    color: white;
+    height: 320px;
+
+
+}
+
+.card img {
+    width: 100%;
+
+}
+
+.card .card-text {
+    padding: 10px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    text-transform: capitalize;
+    line-height: 1;
+    letter-spacing: 1px;
+
+}
+
+.date {
+
+    color: #978243;
+    padding: 12px;
+
+}
+
+.overlay {
+    background-image: url('page_bg-overlay.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.about {
+    background-image: url('about_bg.jpg');
+
+    background-position: top;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 130vh;
+    width: 100vw;
+}
+
+
+
+.text {
+    font-family: "Noto Sans", sans-serif;
+    text-align: center;
+    color: white;
+    font-size: large;
+
+    margin-left: auto;
+    margin-right: auto;
+    letter-spacing: 1px;
+    line-height: 2;
+    vertical-align: baseline;
+    text-shadow: 0px 0px 5px black;
+}
+
+.text p {
+    margin-top: 5px;
+}
+
+.topics .gold-color {
+    font-size: 64px;
+    color: #beab6d;
+    text-shadow: 0px 0px 5px black;
+}
+
+.about-below {
+    display: flex;
+    width: 100vw;
+    margin: 0;
+    padding: 0;
+    border-top: 1px solid #978243;
+    border-bottom: 1px solid #978243;
+    gap: 0;
+    transform: translateY(-50%) scale(1.2);
+    transition: ease 500ms all;
+    opacity: 0;
+}
+
+.scaling {
+    animation: scaling 500ms ease forwards;
+}
+
+.slideup {
+    animation: slideup 500ms ease 0s forwards;
+}
+
+@keyframes slideup {
+    0% {
+        transform: translateY(50px);
+        opacity: 0;
+
+    }
+
+    100% {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
+
+@keyframes scaling {
+    0% {
+        transform: translateY(-50%) scale(1.05);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(-50%) scale(1.0);
+        opacity: 1;
+    }
+}
+
+.about-below img {
+    width: 33.33%;
+}
+
+.gold-color {
+    font-size: 64px;
+    color: #978243;
+    text-shadow: 0px 0px 5px black;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.characters {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.ch1,
+.ch2 {
+    display: flex;
+    gap: 20px;
+}
+
+.ch1 img,
+.ch2 img {
+    width: 150px;
+    box-sizing: border-box;
+
+    &:hover {
+        border: 1px solid #978243;
+    }
+}
+
+.ch3 {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+    gap: 40px;
+    padding-left: 120px;
+    padding-right: 120px;
+
+}
+
+.character-main-pic {
+    flex-direction: column;
+    display: flex;
+    gap: 0;
+    align-items: center;
+    width: 70vw;
+}
+
+.character-main-pic img {
+    width: 60vw;
+    box-sizing: content-box;
+    opacity: 0;
+    animation: opacity 1000ms ease-in 0ms forwards;
+
+    &:hover {
+        border: 1px solid #978243;
+    }
+}
+
+.slider-left,
+.slider-right {
+    cursor: pointer;
+}
+
+.chris,
+.dona,
+.dimitrescu,
+.mia,
+.rose,
+.duke,
+.moreau,
+.miranda,
+.houndwolf,
+.heisenberg {
+    display: none;
+
+}
+
+
+.outertext {
+    background-color: rgba(0, 0, 0, 0.885);
+    width: 70%;
+    padding: 12px;
+    position: relative;
+    bottom: 60px;
+    box-shadow: 0px 0px 10px black;
+}
+
+.ch-text {
+
+
+    border-width: 18px;
+    border-style: solid;
+    border-image: url('enclose_flame.png') 18 stretch;
+}
+
+.ch-text .gold-color {
+    font-size: 48px;
+    text-align: left;
+}
+
+.ch-text p {
+    color: white;
+    line-height: 1.2;
+    letter-spacing: 1px;
+
+}
+
+.ch1 img.active,
+.ch2 img.active {
+    border: 1px solid #978243;
+}
+
+.locations {
+    width: 100vw;
+    height: 130vh;
+
+
+}
+
+.locations .location-bg {
+    width: 100vw;
+
+
+}
+
+.location-bg video {
+    width: 130%;
+
+}
+
+.location-content {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    bottom: 130vh;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    letter-spacing: 1px;
+
+}
+
+.village {
+    width: 60%;
+    background-image: url('locations_img03.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 45%;
+    padding: 12px;
+    box-shadow: 0px 0px 10px black;
+}
+
+
+.village-content {
+    width: 96%;
+    height: 90%;
+    border-width: 18px;
+    border-style: solid;
+    border-image: url('enclose_flame.png') 18 stretch;
+    display: flex;
+    justify-content: right;
+    align-items: center;
+
+}
+
+.village-text {
+    text-align: center;
+    letter-spacing: 1px;
+    line-height: 1.5;
+    font-size: medium;
+
+}
+
+.village-text h1 {
+    color: #E3DDA4;
+    text-shadow: 0px 0px 5px black;
+    font-size: 42px;
+    font-family: "Noto Sans", ;
+}
+
+.neighbour {
+    width: 60%;
+    display: flex;
+    height: 40vh;
+    justify-content: space-between;
+
+}
+
+.settlement,
+.castle {
+    width: 45%;
+    height: 100%;
+    padding: 12px;
+    cursor: pointer;
+
+    &:hover {
+        box-shadow: 0px 0px 10px #E3DDA4;
+        transition: ease 500ms all;
+    }
+
+}
+
+.settlement {
+    background-image: url('locations_img01.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.castle {
+    background-image: url('locations_img02.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.settlement-inner,
+.castle-inner {
+    border-width: 14px;
+    border-style: solid;
+    border-image: url('enclose_flame.png') 18 stretch;
+    text-align: right;
+    justify-self: end;
+    width: 94%;
+    height: 88%;
+    color: #E3DDA4;
+    display: flex;
+    align-items: end;
+    justify-content: end;
+
+}
+
+.gameplay {
+    width: 100%;
+
+    margin-top: 200px;
+}
+
+.game-main {
+    display: flex;
+    width: 100%;
+    margin-top: 120px;
+
+}
+
+.vid2,
+.vid3 {
+    display: none;
+}
+
+.vid1,
+.vid2,
+.vid3 {
+    width: 60%;
+}
+
+.vid1 video,
+.vid2 video,
+.vid3 video {
+    width: 55vw;
+
+    &:hover {
+        transition: ease 500ms all;
+        box-shadow: 0px 0px 10px #E3DDA4;
+    }
+}
+
+.play-icon {
+    position: relative;
+    bottom: 100px;
+    left: 25px;
+    width: 70px;
+    height: 70px;
+    cursor: pointer;
+}
+
+.gameplay-content {
+    color: white;
+
+}
+
+.gameplay-content h1,
+h2 {
+    color: #E3DDA4;
+}
+
+.gameplay-content h1 {
+    text-align: center;
+}
+
+.combat img {
+    width: 100%;
+}
+
+.gameplay-content p {
+    font-size: 20px;
+
+    letter-spacing: 1px;
+    line-height: 1.2;
+    margin-top: 40px;
+    width: 500px;
+
+    margin-right: auto;
+}
+
+
+
+.switch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+
+    img {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+.description {
+    margin-top: 40px;
+
+    background-color: black;
+    padding: 12px 20px;
+    width: 500px;
+
+    h2 {
+        margin-bottom: 20px;
+    }
+
+    p {
+        margin: 0;
+    }
+
+    .video-no {
+        width: fit-content;
+    }
+}
+
+.description-inner {
+    width: 95%;
+    height: 100%;
+    border-width: 14px;
+    border-style: solid;
+    border-image: url('enclose_flame.png') 18 stretch;
+}
+
+.vr-mode {
+    width: 100%;
+    height: 60vh;
+    background-image: url('vrmode_bg.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 60px 0px;
+    border-bottom: 1px solid #978243;
+    border-top: 1px solid #978243;
+    margin-top: 120px;
+}
+
+.vr-content {
+    width: 50%;
+    margin-left: auto;
+    display: flex;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    font-size: 20px;
+    letter-spacing: 1px;
+    line-height: 1.2;
+    color: #978243;
+    gap: 40px;
+
+    p {
+        width: 600px;
+        text-align: center;
+    }
+
+    btn {
+        margin: 0 !important;
+    }
+}
+
+.vr-image {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.ge-logo,
+.ge-content {
+    width: 50%;
+    height: 100%;
+}
+
+.ge-logo {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+
+    img {
+        width: 250px;
+        height: 200px;
+    }
+}
+
+.ge-flex {
+    display: flex;
+    gap: 0;
+    flex-direction: row;
+}
+
+.ge-content {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    p {
+        line-height: 1.2;
+        letter-spacing: 1px;
+        text-align: center;
+        font-size: 16px;
+    }
+
+    h1 {
+        font-size: 42px;
+        color: #E3DDA4;
+        text-align: center;
+    }
+}
+
+.ge-content .combat h2 {
+    text-align: center;
+    color: white;
+}
+
+footer {
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    align-items: center;
+    gap: 40px;
+
+    h2 {
+        color: white;
+    }
+}
+
+.platform {
+    display: flex;
+    gap: 30px;
+
+    img {
+        width: auto;
+    }
+}
+
+.social {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+
+    img {
+        width: 50px;
+        height: 50px;
+    }
+
+}
+
+
+.engine {
+    display: flex;
+    gap: 120px;
+    margin-top: 60px;
+    align-items: center;
+
+    img {
+        width: 150px;
+    }
+}
+
+.portals {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 60vw;
+}
+
+.re-portal {
+    width: 100%;
+    img {
+        width: 100%;
+        border: 1px solid #978243;
+        box-shadow: 0px 0px 10px black;
+    }
+}
+
+.re-games {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    img {
+        width: 49.5%;
+        border: 1px solid #978243;
+        box-shadow: 0px 0px 10px black;
+    }
+}
+
+.end {
+    width: 100%;
+    img {
+        width: 100px;
+    }
+    font: 14px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 60px;
+    margin-bottom: 60px;
+
+
+    div {
+        display: flex;
+        gap: 20px;
+
+
+    }
+
+}
+
+
+.end1 {
+    cursor: pointer;
+}
+
+/* --- 1. Initial State (Applied to all elements that should animate) --- */
+/* This ensures all elements below the fold are initially invisible */
+.awards, .topics, .about, .characters, .locations, .gameplay, .village:nth-of-type(2), .vr-mode, .ge-flex, footer, .end, 
+.awards *, .topics *, .about *, .characters *, .locations *, .gameplay *, .village:nth-of-type(2) *, .vr-mode *, .ge-flex *, footer *, .end * {
+    opacity: 0;
+}
+
+/* Ensure elements in the initial screen view are not hidden */
+.view, .view *, .menu-icon, .btn-buy, .copy {
+    opacity: 1 !important;
+    transform: none !important; 
+    animation: none !important;
+}
+
+/* --- 2. Animation Definition --- */
+
+/* The 'enter' class triggers the animation for the parent element immediately */
+.enter {
+    animation: entering 700ms ease 0ms forwards !important;
+}
+
+/* 3. Cascading Animation for Children */
+/* When the parent has the .enter class, apply the animation to its direct children. */
+.enter > * {
+    animation: entering 700ms ease 200ms forwards !important; /* 200ms delay for children */
+}
+
+/* Extend the delay for grandchildren (if needed for complex layouts, e.g., cards inside topics) */
+.enter > * > * {
+    animation: entering 700ms ease 400ms forwards !important; /* 400ms delay for grandchildren */
+}
+
+/* If you need more specific control, target known deep elements like cards: */
+.topics .card {
+    opacity: 0; /* Reset opacity for specific children */
+}
+.enter .card {
+     animation: entering 700ms ease 400ms forwards !important;
+}
+.enter .card * {
+     animation: entering 700ms ease 600ms forwards !important;
+}
+
+
+/* --- 4. Keyframes (Unchanged/Finalized) --- */
+@keyframes entering {
+    0% {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
